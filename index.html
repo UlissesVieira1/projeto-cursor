@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 488 GTB - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-car"></i>
+                <span>Ferrari 488 GTB</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#specs" class="nav-link">Especificações</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Galeria</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contato</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Ferrari</span>
+                    <span class="title-line">488 GTB</span>
+                </h1>
+                <p class="hero-subtitle">A essência da performance italiana</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">670</span>
+                        <span class="stat-label">CV</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3.0s</span>
+                        <span class="stat-label">0-100 km/h</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">330</span>
+                        <span class="stat-label">km/h</span>
+                    </div>
+                </div>
+                <button class="cta-button" onclick="scrollToSection('specs')">
+                    <span>Explorar</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+            <div class="hero-image">
+                <div class="car-container">
+                    <div class="car-shadow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Specifications Section -->
+    <section id="specs" class="specs">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Especificações Técnicas</h2>
+                <p class="section-subtitle">Performance e tecnologia de ponta</p>
+            </div>
+            <div class="specs-grid">
+                <div class="spec-card">
+                    <div class="spec-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>Motor</h3>
+                    <p>V8 3.9L Twin Turbo</p>
+                    <div class="spec-value">670 CV</div>
+                </div>
+                <div class="spec-card">
+                    <div class="spec-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Aceleração</h3>
+                    <p>0-100 km/h</p>
+                    <div class="spec-value">3.0s</div>
+                </div>
+                <div class="spec-card">
+                    <div class="spec-icon">
+                        <i class="fas fa-gauge-high"></i>
+                    </div>
+                    <h3>Velocidade Máxima</h3>
+                    <p>Velocidade de ponta</p>
+                    <div class="spec-value">330 km/h</div>
+                </div>
+                <div class="spec-card">
+                    <div class="spec-icon">
+                        <i class="fas fa-weight-hanging"></i>
+                    </div>
+                    <h3>Peso</h3>
+                    <p>Peso seco</p>
+                    <div class="spec-value">1.425 kg</div>
+                </div>
+                <div class="spec-card">
+                    <div class="spec-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Transmissão</h3>
+                    <p>Sistema de transmissão</p>
+                    <div class="spec-value">7 velocidades</div>
+                </div>
+                <div class="spec-card">
+                    <div class="spec-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Consumo</h3>
+                    <p>Eficiência energética</p>
+                    <div class="spec-value">11.4 L/100km</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galeria</h2>
+                <p class="section-subtitle">Cada ângulo conta uma história</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="exterior">
+                    <div class="gallery-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-car"></i>
+                            <span>Vista Frontal</span>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Design Aerodinâmico</h3>
+                        <p>Linhas fluidas que cortam o ar</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <div class="gallery-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-car-side"></i>
+                            <span>Interior Luxuoso</span>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Interior Premium</h3>
+                        <p>Conforto e tecnologia</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <div class="gallery-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-car-crash"></i>
+                            <span>Vista Lateral</span>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Perfil Elegante</h3>
+                        <p>Proporções perfeitas</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <div class="gallery-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-cog"></i>
+                            <span>Motor</span>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Motor V8</h3>
+                        <p>Potência pura</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Entre em Contato</h2>
+                <p class="section-subtitle">Agende uma visita para conhecer este ícone</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Telefone</h3>
+                            <p>+55 (11) 9999-9999</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>contato@ferrari488.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Endereço</h3>
+                            <p>São Paulo, SP - Brasil</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Seu email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Sua mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        <span>Enviar Mensagem</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-car"></i>
+                    <span>Ferrari 488 GTB</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ferrari 488 GTB Portfolio. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
